@@ -249,6 +249,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   agent: {fileID: 22864099}
   activeTarget: {fileID: 775515728}
+  damageAmount: 1
 --- !u!195 &22864099
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -895,6 +896,21 @@ CapsuleCollider:
   m_Height: 1.79
   m_Direction: 1
   m_Center: {x: 0, y: 1, z: 0}
+--- !u!114 &775515740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 775515727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5bfa3c623b860740b0099964541e234, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  playerHealth: 0
+  maxHealth: 5
+  aiNavigation: {fileID: 22864098}
 --- !u!1 &878476858
 GameObject:
   m_ObjectHideFlags: 0
@@ -1596,6 +1612,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 775515734}
+    - targetCorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 775515740}
     - targetCorrespondingSourceObject: {fileID: 1767192433, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1704940439}

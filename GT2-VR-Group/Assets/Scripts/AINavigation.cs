@@ -7,6 +7,8 @@ public class AINavigation : MonoBehaviour
     [SerializeField] private NavMeshAgent agent;
     [SerializeField] private Transform activeTarget;
     private bool canMove = true;
+
+    [SerializeField] private int damageAmount = 1;
     IEnumerator stopMove()
     {
         yield return new WaitForSeconds(3.0f);
@@ -31,4 +33,10 @@ public class AINavigation : MonoBehaviour
             StartCoroutine(stopMove());
         }
     }
+
+    public int getDamageAmount()
+    {
+        return damageAmount;
+    }
+
 }
