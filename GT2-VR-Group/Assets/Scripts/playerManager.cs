@@ -5,7 +5,7 @@ public class playerManager : MonoBehaviour
     [SerializeField] private int playerHealth;
     [SerializeField] private int maxHealth = 5;
 
-    [SerializeField] private AINavigation aiNavigation;
+    private AINavigation aiNavigation;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     private void Awake()
@@ -33,6 +33,7 @@ public class playerManager : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Enemy"))
         {
+            aiNavigation = collision.gameObject.GetComponent<AINavigation>();
             TakeDamage(aiNavigation.getDamageAmount());
         }
     }

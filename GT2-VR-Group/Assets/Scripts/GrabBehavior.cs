@@ -5,6 +5,7 @@ using UnityEngine.XR.Interaction.Toolkit.Interactables;
 public class GrabBehavior : MonoBehaviour
 {
     [SerializeField] private float durability = 3;
+    [SerializeField] private float damageAmount;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -27,5 +28,10 @@ public class GrabBehavior : MonoBehaviour
         {
             gameObject.GetComponent<XRGrabInteractable>().enabled = false;
         }
+    }
+
+    public float GetDamageAmount()
+    {
+        return damageAmount;
     }
 }
