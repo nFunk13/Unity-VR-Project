@@ -750,6 +750,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 108575795}
     m_Modifications:
+    - target: {fileID: 4701466887073122796, guid: f0690e493445af94685993978009421c, type: 3}
+      propertyPath: activeTarget
+      value: 
+      objectReference: {fileID: 775515728}
     - target: {fileID: 6457136191242200740, guid: f0690e493445af94685993978009421c, type: 3}
       propertyPath: m_Name
       value: Enemy_Object (4)
@@ -812,6 +816,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 108575795}
     m_Modifications:
+    - target: {fileID: 4701466887073122796, guid: f0690e493445af94685993978009421c, type: 3}
+      propertyPath: activeTarget
+      value: 
+      objectReference: {fileID: 775515728}
     - target: {fileID: 6457136191242200740, guid: f0690e493445af94685993978009421c, type: 3}
       propertyPath: m_Name
       value: Enemy_Object (2)
@@ -1661,6 +1669,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 108575795}
     m_Modifications:
+    - target: {fileID: 4701466887073122796, guid: f0690e493445af94685993978009421c, type: 3}
+      propertyPath: activeTarget
+      value: 
+      objectReference: {fileID: 775515728}
     - target: {fileID: 6457136191242200740, guid: f0690e493445af94685993978009421c, type: 3}
       propertyPath: m_Name
       value: Enemy_Object (1)
@@ -1723,6 +1735,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 108575795}
     m_Modifications:
+    - target: {fileID: 4701466887073122796, guid: f0690e493445af94685993978009421c, type: 3}
+      propertyPath: activeTarget
+      value: 
+      objectReference: {fileID: 775515728}
     - target: {fileID: 6457136191242200740, guid: f0690e493445af94685993978009421c, type: 3}
       propertyPath: m_Name
       value: Enemy_Object (3)
