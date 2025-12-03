@@ -703,7 +703,7 @@ MonoBehaviour:
   m_MovementType: 0
   m_PredictedVisualsTransform: {fileID: 5812523270252668306}
   m_VelocityDamping: 1
-  m_VelocityScale: 0.1
+  m_VelocityScale: 1e-27
   m_AngularVelocityDamping: 1
   m_AngularVelocityScale: 1
   m_TrackPosition: 1
