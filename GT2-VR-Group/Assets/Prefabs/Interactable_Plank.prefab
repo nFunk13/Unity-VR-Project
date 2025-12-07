@@ -280,5 +280,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ad0092352fe95c4090d7016ee027602, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabBehavior
-  durability: 10000
+  durability: 3
   damageAmount: 3
