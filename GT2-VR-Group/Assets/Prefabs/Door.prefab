@@ -692,8 +692,8 @@ MonoBehaviour:
   m_StartingHoverFilters: []
   m_StartingSelectFilters: []
   m_StartingInteractionStrengthFilters: []
-  m_AttachTransform: {fileID: 0}
-  m_SecondaryAttachTransform: {fileID: 0}
+  m_AttachTransform: {fileID: 8161512623685933571}
+  m_SecondaryAttachTransform: {fileID: 3400689131476973893}
   m_UseDynamicAttach: 0
   m_MatchAttachPosition: 1
   m_MatchAttachRotation: 1
@@ -702,7 +702,7 @@ MonoBehaviour:
   m_AttachEaseInTime: 0.15
   m_MovementType: 0
   m_PredictedVisualsTransform: {fileID: 5812523270252668306}
-  m_VelocityDamping: 1
+  m_VelocityDamping: 0.066
   m_VelocityScale: 1e-27
   m_AngularVelocityDamping: 1
   m_AngularVelocityScale: 1

@@ -3444,6 +3444,11 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!4 &1738550544 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3400689131476973893, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+  m_PrefabInstance: {fileID: 1802772140300306611}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1753278289
 GameObject:
   m_ObjectHideFlags: 0
@@ -4602,6 +4607,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1100518756}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &2051758136 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8161512623685933571, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+  m_PrefabInstance: {fileID: 1802772140300306611}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1509011201343572607
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4675,6 +4685,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 844643799997392479, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+      propertyPath: m_SelectMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 844643799997392479, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+      propertyPath: m_VelocityScale
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 844643799997392479, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+      propertyPath: m_AttachTransform
+      value: 
+      objectReference: {fileID: 2051758136}
+    - target: {fileID: 844643799997392479, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+      propertyPath: m_VelocityDamping
+      value: 0.066
+      objectReference: {fileID: 0}
+    - target: {fileID: 844643799997392479, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+      propertyPath: m_UseDynamicAttach
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 844643799997392479, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+      propertyPath: m_AngularVelocityDamping
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 844643799997392479, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
+      propertyPath: m_SecondaryAttachTransform
+      value: 
+      objectReference: {fileID: 1738550544}
     - target: {fileID: 2727506991195995290, guid: eab6f79f5c165c243b6c5974ad4a337b, type: 3}
       propertyPath: m_Name
       value: Door
