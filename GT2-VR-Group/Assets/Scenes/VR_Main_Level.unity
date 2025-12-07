@@ -585,7 +585,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 292565}
+  m_Mesh: {fileID: 406149254}
 --- !u!33 &14211670
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -10206,6 +10206,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SledgeHammer (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6175472454394282540, guid: 7c84ec7fc361f7d4cbe6b06be010b561, type: 3}
+      propertyPath: m_TagString
+      value: Weapon
+      objectReference: {fileID: 0}
     - target: {fileID: 6843360195030145174, guid: 7c84ec7fc361f7d4cbe6b06be010b561, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.33
@@ -10916,35 +10920,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1375102492445341894, guid: 099057114fbfa384cac15e9afd032ec7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 760852943}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 099057114fbfa384cac15e9afd032ec7, type: 3}
 --- !u!4 &760852941 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1755991275775271548, guid: 099057114fbfa384cac15e9afd032ec7, type: 3}
   m_PrefabInstance: {fileID: 760852940}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &760852942 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1375102492445341894, guid: 099057114fbfa384cac15e9afd032ec7, type: 3}
-  m_PrefabInstance: {fileID: 760852940}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &760852943
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 760852942}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ad0092352fe95c4090d7016ee027602, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrabBehavior
-  durability: 3
-  damageAmount: 3
 --- !u!1 &775515727 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
