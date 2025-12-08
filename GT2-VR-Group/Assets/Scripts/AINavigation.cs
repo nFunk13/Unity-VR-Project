@@ -6,7 +6,7 @@ public class AINavigation : MonoBehaviour
 {
     [SerializeField] private NavMeshAgent agent;
     [SerializeField] private Transform activeTarget;
-    private bool canMove = true;
+    private bool canMove = false;
     private bool canDealDamage = true;
 
     [SerializeField] private int damageAmount = 1;
@@ -17,6 +17,11 @@ public class AINavigation : MonoBehaviour
         yield return new WaitForSeconds(3.0f);
         canMove = true;
         canDealDamage = true;
+    }
+
+    public void SetCanMove(bool value)
+    {
+        canMove = value;
     }
 
     // Update is called once per frame
