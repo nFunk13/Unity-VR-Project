@@ -1,9 +1,11 @@
+using System.Collections;
 using UnityEngine;
 
 public class playerManager : MonoBehaviour
 {
     [SerializeField] private int playerHealth;
     [SerializeField] private int maxHealth = 5;
+    private bool canBeDamaged = true;
 
     private AINavigation aiNavigation;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -34,12 +36,22 @@ public class playerManager : MonoBehaviour
         return playerHealth;
     }
 
+    IEnumerator ResetDamage()
+    {
+        yield return new WaitForSeconds(3f);
+        aiNavigation.canDealDamage = true;
+        Debug.Log("Can be damage: " +  canBeDamaged);
+    }
+
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Enemy"))
         {
+            canBeDamaged = false;
             aiNavigation = collision.gameObject.GetComponent<AINavigation>();
             TakeDamage(aiNavigation.getDamageAmount());
+            aiNavigation.canDealDamage = false;
+            StartCoroutine(ResetDamage());
         }
     }
 }

@@ -6,17 +6,26 @@ public class AINavigation : MonoBehaviour
 {
     [SerializeField] private NavMeshAgent agent;
     [SerializeField] private Transform activeTarget;
-    private bool canMove = false;
-    private bool canDealDamage = true;
+    public bool canMove = false;
+    public bool canDealDamage = true;
 
     [SerializeField] private int damageAmount = 1;
     [SerializeField] private float health = 1;
     private GrabBehavior hitWeapon;
+    private AudioSource audioSource;
+    [SerializeField] AudioClip hurtSoundEffect;
+    [SerializeField] AudioClip hitSoundEffect;
+
+    private void Awake()
+    {
+        audioSource = GetComponent<AudioSource>();
+    }
+
+    [SerializeField] private GameObject deathParticle;
     IEnumerator stopMove()
     {
         yield return new WaitForSeconds(3.0f);
         canMove = true;
-        canDealDamage = true;
     }
 
     public void SetCanMove(bool value)
@@ -42,18 +51,24 @@ public class AINavigation : MonoBehaviour
     {
         if (collision.gameObject.tag == "Player" && canDealDamage)
         {
-            Debug.Log("Hit");
-            canMove = false;
-            canDealDamage = false;
-            StartCoroutine(stopMove());
+            if (canDealDamage)
+            {
+                audioSource.clip = hitSoundEffect;
+                audioSource.Play();
+                canMove = false;
+                StartCoroutine(stopMove());
+            }
         }
 
         if (collision.gameObject.tag == "Weapon")
         {
+            audioSource.clip = hurtSoundEffect;
+            audioSource.Play();
             hitWeapon = collision.gameObject.GetComponent<GrabBehavior>();
             health -= hitWeapon.GetDamageAmount();
             if (health <= 0)
             {
+                Instantiate(deathParticle, transform.position, Quaternion.identity);
                 Destroy(gameObject);
             }
         }
@@ -61,7 +76,11 @@ public class AINavigation : MonoBehaviour
 
     public int getDamageAmount()
     {
-        return damageAmount;
+        if (canDealDamage)
+        {
+            return damageAmount;
+        }
+        return 0;
     }
 
 }

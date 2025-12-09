@@ -23,7 +23,6 @@ public class GrabBehavior : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log("Durability" + durability);
         if (durability <= 0)
         {
             gameObject.GetComponent<XRGrabInteractable>().enabled = false;
