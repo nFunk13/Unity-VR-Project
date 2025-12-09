@@ -127,7 +127,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.5
-  m_Speed: 3.5
+  m_Speed: 1.5
   m_Acceleration: 8
   avoidancePriority: 50
   m_AngularSpeed: 120
@@ -153,6 +153,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   agent: {fileID: 980402594590413756}
   activeTarget: {fileID: 0}
+  canMove: 0
+  canDealDamage: 1
   damageAmount: 1
   health: 1
   hurtSoundEffect: {fileID: 8300000, guid: 42e302d82a136a647b9918ad348e3534, type: 3}

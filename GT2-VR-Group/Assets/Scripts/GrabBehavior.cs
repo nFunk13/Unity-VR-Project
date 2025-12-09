@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit.Filtering;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
@@ -26,6 +27,7 @@ public class GrabBehavior : MonoBehaviour
         if (durability <= 0)
         {
             gameObject.GetComponent<XRGrabInteractable>().enabled = false;
+            Destroy(gameObject);
         }
     }
 
