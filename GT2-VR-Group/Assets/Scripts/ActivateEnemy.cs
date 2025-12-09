@@ -26,6 +26,7 @@ public class ActivateEnemy : MonoBehaviour
         if (other.gameObject.tag == "Player")
         {
             AwakenEnemies();
+            gameObject.SetActive(false);
         }
     }
 
