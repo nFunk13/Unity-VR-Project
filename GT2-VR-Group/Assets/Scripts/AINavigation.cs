@@ -68,7 +68,7 @@ public class AINavigation : MonoBehaviour
             health -= hitWeapon.GetDamageAmount();
             if (health <= 0)
             {
-                Instantiate(deathParticle, transform.position, Quaternion.identity);
+                Instantiate(deathParticle, transform.position, Quaternion.LookRotation(Vector3.up));
                 Destroy(gameObject);
             }
         }
