@@ -11,9 +11,9 @@ GameObject:
   - component: {fileID: 2514023773086323035}
   - component: {fileID: 1534672871526080254}
   - component: {fileID: 3650369333859543604}
-  - component: {fileID: 201649478032559740}
-  - component: {fileID: 5581840574896022574}
   - component: {fileID: 3611504345223817664}
+  - component: {fileID: 3103256377826039230}
+  - component: {fileID: 7343157565666763259}
   m_Layer: 0
   m_Name: Dumbell1
   m_TagString: Untagged
@@ -93,7 +93,22 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!54 &201649478032559740
+--- !u!114 &3611504345223817664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3001732584150584289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ad0092352fe95c4090d7016ee027602, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrabBehavior
+  durability: 3
+  damageAmount: 3
+  hitSoundEffect: {fileID: 8300000, guid: 42e302d82a136a647b9918ad348e3534, type: 3}
+--- !u!54 &3103256377826039230
 Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -101,7 +116,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3001732584150584289}
   serializedVersion: 5
-  m_Mass: 5
+  m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -120,7 +135,7 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &5581840574896022574
+--- !u!114 &7343157565666763259
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -248,21 +263,6 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
---- !u!114 &3611504345223817664
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3001732584150584289}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ad0092352fe95c4090d7016ee027602, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrabBehavior
-  durability: 3
-  damageAmount: 3
-  hitSoundEffect: {fileID: 8300000, guid: 42e302d82a136a647b9918ad348e3534, type: 3}
 --- !u!1 &4153904698946771486
 GameObject:
   m_ObjectHideFlags: 0
